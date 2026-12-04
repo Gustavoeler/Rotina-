@@ -1,0 +1,6 @@
+{
+  "name": "Rotina+",
+  "description": "Assistente pessoal de treino, treino em casa, tarefas e evolução corporal com inteligência artificial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
